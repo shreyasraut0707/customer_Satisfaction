@@ -1,0 +1,17 @@
+Feature,Importance
+Response_Time_Hours,0.15694158646340145
+Age_Priority_Interaction,0.1351085238932768
+Customer Age,0.12227058306922158
+Ticket Subject_Encoded,0.10724163424753562
+Purchase_DayOfWeek,0.0746854777480216
+Purchase_Month,0.07200043353186442
+Ticket Channel_Encoded,0.05463030990408064
+Ticket Type_Encoded,0.05075439349220429
+Complexity_Score,0.04913462401714525
+Customer Gender_Encoded,0.043575935448791896
+Ticket Priority_Encoded,0.040095014959311163
+Age_Category_Encoded,0.03585593124608592
+Purchase_Quarter,0.030699358520024176
+Purchase_IsWeekend,0.015198223686532663
+Purchase_Year,0.0118079697725026
+Response_Speed_Encoded,0.0
